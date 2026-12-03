@@ -3,7 +3,7 @@
 window.AGROMAP_SITE = {
   paperUrl: "",
   paperLabel: "",
-  arxivUrl: "",
+  arxivUrl: "https://arxiv.org/abs/2612.01640",
   codeUrl: "",
   datasetUrl: "",
   siteUrl: "https://deepplants.github.io/agromap3d/",
