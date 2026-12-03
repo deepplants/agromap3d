@@ -150,5 +150,21 @@ body{font-size:17px;line-height:1.75}
 .hero .conference-logo{display:block;width:180px;height:auto;margin:0 auto}
 @media(max-width:580px){.hero .conference-logo{width:160px}}
 
-/* Official arXiv white logo: https://github.com/arXiv/arxiv-base/blob/develop/arxiv/base/static/images/arxiv-logo-one-color-white.svg */
-.button .arxiv-icon{width:24px;height:auto;flex-shrink:0}
+
+/* Paper action: label above the supplied logo, with only its blank margins hidden. */
+.arxiv-mark{position:relative;display:block;width:110px;max-width:100%;aspect-ratio:534 / 252;overflow:hidden;flex-shrink:0}
+.arxiv-mark img{position:absolute;width:149.812734%;max-width:none;height:auto;left:-25.468165%;top:-49.603175%;mix-blend-mode:multiply}
+.resource-actions .button.primary.paper-link{flex-direction:column;gap:3px;padding:9px 10px;background:#fff;color:var(--ink);border-color:#ccd7c7}
+.resource-actions .button.primary.paper-link:hover{background:#fff;border-color:var(--green)}
+.paper-button-label{font-weight:600;line-height:1.4}
+.nav-paper.paper-link{flex-direction:column;gap:0;line-height:1.2}
+.nav-paper .arxiv-mark{width:76px}
+
+/* Larger headings retain the existing typeface and responsive hierarchy. */
+.section h2{font-size:2.875rem;line-height:1.2}
+.section h3{font-size:1.375rem}
+.hero .paper-title{font-size:clamp(20px,2.45vw,34px)}
+@media(max-width:1100px){.section h2{font-size:2.625rem}}
+@media(max-width:860px){.section h2{font-size:2.375rem}}
+@media(max-width:760px){.hero .paper-title{font-size:1.5rem}}
+@media(max-width:580px){.section h2{font-size:2.125rem}.section h3{font-size:1.25rem}}
