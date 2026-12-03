@@ -168,3 +168,14 @@ body{font-size:17px;line-height:1.75}
 @media(max-width:860px){.section h2{font-size:2.375rem}}
 @media(max-width:760px){.hero .paper-title{font-size:1.5rem}}
 @media(max-width:580px){.section h2{font-size:2.125rem}.section h3{font-size:1.25rem}}
+
+/* Secondary paper resource sits beneath Paper without changing the main row. */
+.supplement-link{grid-column:1;grid-row:2;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:36px;padding:7px 8px;border:1px solid #ccd7c7;border-radius:6px;background:var(--paper);color:var(--green);font-size:.875rem;line-height:1.35;white-space:nowrap;transition:background .2s,border-color .2s}
+.supplement-link svg{width:14px;height:14px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+.supplement-link:hover{background:var(--soft);border-color:#90a57c}
+@media(max-width:580px){.supplement-link{grid-column:1/-1;justify-self:center;padding:8px 14px}}
+
+/* Make the numbered section labels and evaluation heading easy to read. */
+.section-label,.facts-scope{font-size:.9375rem;line-height:1.55}
+.dataset-image>span{font-size:.875rem}
+@media(max-width:580px){.section-label,.facts-scope{font-size:.875rem}}
