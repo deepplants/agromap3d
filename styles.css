@@ -149,3 +149,6 @@ body{font-size:17px;line-height:1.75}
 /* Conference branding uses the same width as the affiliation logo. */
 .hero .conference-logo{display:block;width:180px;height:auto;margin:0 auto}
 @media(max-width:580px){.hero .conference-logo{width:160px}}
+
+/* Official arXiv white logo: https://github.com/arXiv/arxiv-base/blob/develop/arxiv/base/static/images/arxiv-logo-one-color-white.svg */
+.button .arxiv-icon{width:24px;height:auto;flex-shrink:0}
