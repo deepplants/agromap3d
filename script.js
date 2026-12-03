@@ -12,7 +12,7 @@
       link.href = url; link.target = "_blank"; link.rel = "noopener";
     });
     document.querySelectorAll(`[data-${name}-status]`).forEach(label => {
-      label.textContent = "Available";
+      label.textContent = name === "paper" && url === publicUrl(config.arxivUrl) ? "arXiv" : "Available";
     });
   };
   configureLinks("paper", config.paperUrl || config.arxivUrl);
